@@ -3,7 +3,7 @@ let nav = document.createElement('nav')
 let logo = document.createElement('a')
 logo.classList.add('logo')
 logo.textContent = 'KEMET'
-logo.href = 'project.html'
+logo.href = 'index.html'
 
 let menu = document.createElement('button')
 menu.textContent = '⚌ SECTIONS'
