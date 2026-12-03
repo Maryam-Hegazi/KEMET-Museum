@@ -7,7 +7,7 @@ let logo = document.createElement('a')
 logo.classList.add('logo')
 logo.textContent = 'ETERNAL KEMET'
 logo.style.textShadow='px 1px var(--charcoal)'
-logo.href = 'project.html'
+logo.href = 'index.html'
 
 let menu = document.createElement('button')
 menu.textContent = '⚌ SECTIONS'
@@ -21,7 +21,7 @@ links.classList.add('links')
 
 let home = document.createElement('a')
 home.textContent = 'Home'
-home.href = 'project.html'
+home.href = 'index.html'
 
 let collections = document.createElement('a')
 collections.textContent = 'Collections'
