@@ -16,7 +16,7 @@ links.classList.add('links')
 
 let home = document.createElement('a')
 home.textContent = 'Home'
-home.href = 'project.html'
+home.href = 'index.html'
 
 let collections = document.createElement('a')
 collections.textContent = 'Collections'
